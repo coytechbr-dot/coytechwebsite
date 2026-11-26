@@ -1,0 +1,5 @@
+# Git ignore para deploy do site institucional Coytech
+juri pages skills/
+juri pages skills.zip
+Coytech Home.dc.html
+*.log
