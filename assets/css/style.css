@@ -1007,16 +1007,285 @@ body {
   text-decoration: underline;
 }
 
-/* Mobile Media Queries */
-@media (max-width: 920px) {
-  .desktop-nav, .header-actions {
-    display: none;
-  }
-  .mobile-menu-btn {
-    display: grid;
-  }
+/* Floating Quick WhatsApp Action Button (Mobile & Desktop) */
+.floating-whatsapp-fab {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #FFFFFF;
+  box-shadow: 0 10px 28px rgba(37, 211, 102, 0.45);
+  display: grid;
+  place-items: center;
+  z-index: 99;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  text-decoration: none;
+}
+
+.floating-whatsapp-fab:hover {
+  transform: scale(1.08);
+  box-shadow: 0 14px 34px rgba(37, 211, 102, 0.6);
+  color: #FFFFFF;
+}
+
+.floating-whatsapp-fab svg {
+  width: 30px;
+  height: 30px;
+  fill: #FFFFFF;
+}
+
+/* ==========================================================================
+   Mobile Optimization Suite (Max-Width: 768px & 480px)
+   ========================================================================== */
+@media (max-width: 768px) {
   body {
-    padding-top: 130px;
+    padding-top: 104px;
+  }
+
+  .top-announcement {
+    padding: 8px 12px;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .top-announcement .badge {
+    font-size: 11px;
+    padding: 2px 6px;
+  }
+
+  .top-announcement a {
+    display: inline-block;
+  }
+
+  .site-header {
+    padding: 6px 0;
+  }
+
+  .header-container {
+    padding: 10px 16px;
+  }
+
+  .header-logo img {
+    height: 28px;
+  }
+
+  .mobile-menu-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+  }
+
+  /* Hero Section Mobile Polish */
+  .hero-section {
+    padding-bottom: 70px;
+  }
+
+  .hero-grid {
+    padding-top: 24px;
+    gap: 32px;
+  }
+
+  .hero-title {
+    font-size: clamp(30px, 8.5vw, 42px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+  }
+
+  .hero-lead {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+  }
+
+  .hero-features-list {
+    gap: 8px 14px;
+    font-size: 14px;
+    margin-bottom: 28px;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+
+  .hero-cta-group a {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+    font-size: 15px;
+  }
+
+  /* Glassmorphism Hero Card Mobile */
+  .glass-card-hero {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .card-comparison-row {
+    padding: 10px 0;
+    font-size: 14px;
+  }
+
+  .hero-stat-banner {
+    padding: 14px;
+    border-radius: 14px;
+  }
+
+  .hero-stat-banner span:last-child {
+    font-size: 28px;
+  }
+
+  /* Main Floating Canvas Transition */
+  .main-content {
+    margin-top: -40px;
+    border-radius: 32px 32px 0 0;
+    padding-top: 24px;
+  }
+
+  /* Floating Subnav Pills Horizontal Scroll */
+  .floating-nav-bar {
+    top: 6px;
+    padding: 0 10px;
+  }
+
+  .capsule-nav {
+    padding: 4px;
+    gap: 3px;
+    font-size: 13px;
+  }
+
+  .capsule-nav a {
+    padding: 6px 12px;
+  }
+
+  /* Section Titles & Spacing Mobile */
+  .section-container,
+  .section-container-narrow,
+  .diagnostico-section-wrap,
+  .cta-showcase-section {
+    padding: 48px 16px 32px;
+  }
+
+  .section-title {
+    font-size: clamp(26px, 7vw, 34px);
+    line-height: 1.15;
+    margin-bottom: 14px;
+  }
+
+  .section-header-center {
+    margin-bottom: 32px;
+  }
+
+  /* Services Grid Mobile */
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .service-card-white,
+  .service-card-featured-inner {
+    padding: 22px 18px;
+    min-height: auto;
+  }
+
+  /* Results Metric Cards in 2x2 Grid (Evita scroll longo) */
+  .results-box-dark {
+    padding: 32px 16px 24px;
+    border-radius: 24px;
+  }
+
+  .results-box-dark > div > div:nth-of-type(2) {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 10px !important;
+    margin-top: 32px !important;
+  }
+
+  .results-metric-card {
+    min-height: 200px;
+    padding: 18px 12px;
+    border-radius: 16px;
+  }
+
+  .results-metric-card .metric-big-num {
+    font-size: 24px;
+  }
+
+  .results-metric-desc {
+    font-size: 12px;
+    line-height: 1.35;
+    margin-top: 4px;
+  }
+
+  /* Showcase Media Split Mobile */
+  .showcase-grid {
+    gap: 28px;
+  }
+
+  .floating-kpi-badge {
+    padding: 8px 12px;
+    border-radius: 10px;
+  }
+
+  /* Testimonial Section Mobile */
+  .testimonial-card-grid {
+    border-radius: 20px;
+  }
+
+  .testimonial-media-slot {
+    min-height: 240px;
+  }
+
+  /* Final CTA Showcase Mobile Polish */
+  .cta-showcase-section {
+    padding: 48px 16px 60px;
+  }
+
+  .cta-mascot-badge {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 16px;
+  }
+
+  .cta-mascot-badge img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .cta-showcase-title {
+    font-size: clamp(28px, 7.5vw, 36px);
+  }
+
+  .cta-showcase-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 15px;
+    font-size: 15px;
+  }
+
+  .floating-element {
+    position: static;
+    margin: 8px 0;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Footer Mobile */
+  .footer-top-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 40px 16px 24px;
+  }
+
+  .footer-bottom-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 14px;
+    padding: 20px 16px;
   }
 }
 
