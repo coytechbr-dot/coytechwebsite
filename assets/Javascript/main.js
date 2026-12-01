@@ -64,22 +64,4 @@ document.addEventListener('DOMContentLoaded', () => {
 
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll(); // initial state check
-
-  // Lazy loading IntersectionObserver for external image slots or deferred media
-  const lazyImages = document.querySelectorAll('img[loading="lazy"]');
-  if ('IntersectionObserver' in window) {
-    const imgObserver = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const img = entry.target;
-          if (img.dataset.src) {
-            img.src = img.dataset.src;
-          }
-          observer.unobserve(img);
-        }
-      });
-    }, { rootMargin: '100px' });
-
-    lazyImages.forEach(img => imgObserver.observe(img));
-  }
 });

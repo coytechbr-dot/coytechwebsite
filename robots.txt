@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coytech.com.br/sitemap.xml

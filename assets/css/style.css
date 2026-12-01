@@ -733,7 +733,7 @@ body {
   font-weight: 700;
   font-size: 17px;
   color: var(--color-text-main);
-  margin-bottom: 6px;
+  margin: 0 0 6px;
 }
 
 .ganho-desc {
@@ -928,19 +928,19 @@ body {
 }
 
 .results-card-produtividade {
-  background-image: linear-gradient(180deg, rgba(11, 15, 22, 0.15) 0%, rgba(11, 15, 22, 0.85) 100%), url('../imagem/card-bg-produtividade.webp');
+  background-image: linear-gradient(180deg, rgba(11, 15, 22, 0.15) 0%, rgba(11, 15, 22, 0.85) 100%), url('../imagem/resultado-aumento-produtividade-sistemas-coytech.webp');
 }
 
 .results-card-retrabalho {
-  background-image: linear-gradient(180deg, rgba(11, 15, 22, 0.15) 0%, rgba(11, 15, 22, 0.85) 100%), url('../imagem/card-bg-retrabalho.webp');
+  background-image: linear-gradient(180deg, rgba(11, 15, 22, 0.15) 0%, rgba(11, 15, 22, 0.85) 100%), url('../imagem/resultado-reducao-retrabalho-automacao-coytech.webp');
 }
 
 .results-card-tempo {
-  background-image: linear-gradient(180deg, rgba(11, 15, 22, 0.15) 0%, rgba(11, 15, 22, 0.85) 100%), url('../imagem/card-bg-tempo.webp');
+  background-image: linear-gradient(180deg, rgba(11, 15, 22, 0.15) 0%, rgba(11, 15, 22, 0.85) 100%), url('../imagem/resultado-economia-tempo-automacao-processos-coytech.webp');
 }
 
 .results-card-tempo-real {
-  background-image: linear-gradient(180deg, rgba(11, 15, 22, 0.15) 0%, rgba(11, 15, 22, 0.85) 100%), url('../imagem/card-bg-tempo-real.webp');
+  background-image: linear-gradient(180deg, rgba(11, 15, 22, 0.15) 0%, rgba(11, 15, 22, 0.85) 100%), url('../imagem/resultado-dashboards-tempo-real-bi-coytech.webp');
 }
 
 .metric-big-num {

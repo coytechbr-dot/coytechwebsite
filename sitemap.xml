@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://coytech.com.br/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://coytech.com.br/assets/imagem/og-coytech-sistemas-sob-medida-bi-ia.jpg</image:loc>
+      <image:title>Coytech - Sistemas Sob Medida, Business Intelligence e Agentes de IA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://coytech.com.br/assets/imagem/dashboard-business-intelligence-coydash-coytech.webp</image:loc>
+      <image:title>Painel de Business Intelligence Coydash Coytech com dashboards e KPIs em tempo real</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://coytech.com.br/assets/imagem/sistema-gestao-ordens-de-servico-digital-coytech.webp</image:loc>
+      <image:title>Sistema de gestão de ordens de serviço digital sem papel Coytech</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://coytech.com.br/assets/imagem/painel-agentes-ia-autonomos-automacao-coytech.webp</image:loc>
+      <image:title>Painel de orquestração de agentes de IA autônomos Coytech</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://coytech.com.br/assets/imagem/equipe-desenvolvimento-sistemas-bi-coytech-araras.jpg</image:loc>
+      <image:title>Equipe de desenvolvimento de sistemas sob medida e Business Intelligence Coytech em Araras SP</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://coytech.com.br/assets/imagem/depoimento-cliente-dco-solucoes-sistema-coytech.webp</image:loc>
+      <image:title>Depoimento de cliente DCO Soluções recomendando a Coytech</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://coytech.com.br/assets/imagem/diagnostico-gratuito-maturidade-digital-processos-coytech.webp</image:loc>
+      <image:title>Diagnóstico gratuito de maturidade digital e processos Coytech</image:title>
+    </image:image>
+  </url>
+</urlset>
